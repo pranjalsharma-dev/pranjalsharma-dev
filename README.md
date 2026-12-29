@@ -26,7 +26,7 @@ SQL • REST APIs • QA Testing • React • Data Analysis
 ## About Me
 
 I'm a Computer Science graduate and Technical Operations 
-Analyst based in Jaipur, India, with interests in software 
+Lead based in Jaipur, India, with interests in software 
 development, data analysis, API testing, and technical 
 operations.
 
