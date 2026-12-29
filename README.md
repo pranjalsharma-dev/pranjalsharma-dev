@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Pranjal Sharma 👋</h1>
 
 <h3 align="center">
-Technical Operations Analyst | Computer Science Graduate
+Technical Operations Lead | Computer Science Graduate
 </h3>
 
 <p align="center">
